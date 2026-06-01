@@ -1,0 +1,6 @@
+Sentiment Classification,Win Rate (%),Trade Count,Trading Volume (USD),Avg Position Size (USD),Long Trade Count,Short Trade Count,Long Ratio (%)
+Extreme Fear,37.06,21400,114484300,5349.73,10122,9415,51.81
+Extreme Greed,46.49,39992,124465200,3112.25,12797,14849,46.29
+Fear,42.08,61837,483324800,7816.11,27045,28147,49.00
+Greed,38.48,50303,288582500,5638.26,19866,19662,50.26
+Neutral,39.70,37864,269461700,4755.17,16717,16447,49.58
