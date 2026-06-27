@@ -1,418 +1,296 @@
-# Trader Performance vs Market Sentiment Analysis
+# 📈 Trader Performance vs Market Sentiment Analysis
 
-## 🚀 Quick Start
+```{=html}
+<p align="center">
+```
+`<strong>`{=html}Interactive Analytics Dashboard • Machine Learning •
+Streamlit • Bitcoin Market Intelligence`</strong>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+![Python](https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-yellow?style=for-the-badge)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Random_Forest-orange?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-```powershell
-# Activate virtual environment
-.\.venv\Scripts\Activate.ps1
+```{=html}
+</p>
+```
+> **Analyze 174,327 crypto trades against the Bitcoin Fear & Greed Index
+> to uncover profitable trading patterns using Exploratory Data
+> Analysis, Machine Learning, and an interactive Streamlit dashboard.**
 
-# Install dependencies (if needed)
-pip install -r requirements.txt
+------------------------------------------------------------------------
 
-# Run the interactive dashboard
-streamlit run dashboard.py
+# 📑 Table of Contents
+
+-   Overview
+-   Features
+-   Dashboard Preview
+-   Project Workflow
+-   Key Results
+-   Machine Learning
+-   Tech Stack
+-   Repository Structure
+-   Quick Start
+-   Reports
+-   Future Improvements
+-   Author
+
+------------------------------------------------------------------------
+
+# 🚀 Overview
+
+This project studies the relationship between **Bitcoin market
+sentiment** and **trader profitability** using:
+
+-   Hyperliquid historical trade data
+-   Bitcoin Fear & Greed Index
+-   Random Forest Machine Learning
+-   Interactive Streamlit Dashboard
+
+### Project Statistics
+
+  Metric                                            Value
+  ------------------------ ------------------------------
+  Total Trades                                **174,327**
+  Sentiment Classes                                 **5**
+  ML Algorithm                          **Random Forest**
+  Most Important Feature     **Trade Direction (70.78%)**
+  Best Win Rate                                **46.49%**
+
+------------------------------------------------------------------------
+
+# ✨ Features
+
+-   📊 Interactive Streamlit Dashboard
+-   🎯 KPI Metrics
+-   📈 Sentiment Analysis
+-   🤖 Random Forest Prediction
+-   💹 Trader Segmentation
+-   📋 Automated CSV Reports
+-   🌐 HTML Report
+-   🔍 Trade Explorer
+
+------------------------------------------------------------------------
+
+# 📸 Dashboard Preview
+
+> Replace these placeholders with screenshots.
+
+    assets/
+    ├── dashboard.png
+    ├── charts.png
+    ├── kpi.png
+    └── traders.png
+
+------------------------------------------------------------------------
+
+# 🏗 Project Workflow
+
+``` text
+Raw Data
+   │
+   ▼
+Data Cleaning
+   │
+   ▼
+Feature Engineering
+   │
+   ▼
+Merge Sentiment
+   │
+   ▼
+EDA
+   │
+   ▼
+Machine Learning
+   │
+   ▼
+Interactive Dashboard
 ```
 
-The dashboard will open at `http://localhost:8501` with interactive filters, KPI metrics, and real-time analysis.
+------------------------------------------------------------------------
 
----
+# 📊 Analysis Performed
 
-## Overview
+-   Profitability Analysis
+-   Win Rate Analysis
+-   Trading Activity
+-   Position Size Analysis
+-   Long vs Short Bias
+-   Trader Segmentation
+-   Random Forest Classification
 
-This project analyzes the relationship between Bitcoin market sentiment and trader performance using Hyperliquid historical trade data and the Bitcoin Fear & Greed Index.
+------------------------------------------------------------------------
 
-The goal is to understand how market sentiment influences trader profitability, trading behavior, and decision-making, and to derive actionable trading insights.
+# 📈 Key Findings
 
-**Dataset:** 174,327 trades across 5 sentiment classifications  
-**Key Finding:** Trade direction (70.78%) is 10x more predictive than sentiment (0.69%)
+  Finding              Insight
+  -------------------- ---------------------------
+  🚀 Extreme Greed     Highest profitability
+  📉 Fear              Highest trading activity
+  💰 Large Positions   \~21× higher profits
+  🎯 Direction         70.78% feature importance
+  🧠 Top Traders       Consistently outperform
 
----
+------------------------------------------------------------------------
 
-## Datasets
+# 💡 Trading Recommendations
 
-### Bitcoin Fear & Greed Index
+1.  Follow momentum during Extreme Greed.
+2.  Trade volatility during Fear markets.
+3.  Adjust position size according to sentiment.
+4.  Prioritize directional accuracy.
+5.  Learn from top trader behaviour.
 
-Contains daily market sentiment classifications:
+------------------------------------------------------------------------
 
-- Extreme Fear
-- Fear
-- Neutral
-- Greed
-- Extreme Greed
+# 🤖 Machine Learning
 
-Columns:
+### Model
 
-- `date`
-- `classification`
-- `value`
+-   Random Forest Classifier
 
-### Hyperliquid Historical Trader Data
+### Features
 
-Contains trade-level information including:
+-   Sentiment
+-   Fear & Greed Value
+-   Trade Direction
+-   Position Size
 
-- `Account`
-- `Coin`
-- `Execution Price`
-- `Size USD`
-- `Side`
-- `Direction`
-- `Closed PnL`
-- `Timestamp`
+### Target
 
----
+-   Win / Loss
 
-## Project Workflow
+### Result
 
-### Data Preparation
+Trade Direction dominates prediction with **70.78% importance**, making
+it significantly more influential than sentiment alone.
 
-- Loaded and inspected both datasets
-- Checked missing values and duplicates
-- Converted timestamps to daily dates
-- Merged trader data with sentiment data using date
-- Created profitability indicator (`win`)
+------------------------------------------------------------------------
 
-### Analyses Performed
+# 🛠 Tech Stack
 
-1. **Profitability by Market Sentiment**
-   - Average PnL
-   - Median PnL
-   - Total PnL
+  Category        Technologies
+  --------------- ---------------
+  Language        Python 3.11
+  Data            Pandas, NumPy
+  Visualization   Matplotlib
+  ML              Scikit-Learn
+  Dashboard       Streamlit
+  Notebook        Jupyter
 
-2. **Win Rate by Market Sentiment**
-   - Win Rate (%)
+------------------------------------------------------------------------
 
-3. **Trading Activity Analysis**
-   - Number of Trades
-   - Trading Volume (USD)
+# 📂 Repository Structure
 
-4. **Long vs Short Bias Analysis**
-   - Long Trade Count
-   - Short Trade Count
-   - Long Position Ratio (%)
-
-5. **Position Size Analysis**
-   - Average Position Size
-   - Median Position Size
-   - Total Position Size
-
-6. **Trader Segmentation**
-   - Large vs Small Position Traders
-   - Frequent vs Infrequent Traders
-   - Top vs Bottom Traders
-
-7. **Predictive Modeling (Bonus)**
-   - Random Forest classifier to predict trade profitability
-   - Features: sentiment, index value, direction, position size
-   - Target: `win`
-   - Evaluation: accuracy, classification report, feature importance
-
----
-
-## Key Findings
-
-1. **Extreme Greed Drives Profitability** — Extreme Greed sentiment shows the highest win rate (46.49%), indicating traders are most successful during peak bullish conditions.
-
-2. **Fear Conditions Generate Maximum Activity** — Fear periods dominate trading activity with 61,837 trades and $483.3M volume—significantly higher than other sentiments.
-
-3. **Position Sizing Inversely Correlates with Sentiment** — Fear periods see the largest average positions ($7,816), while Extreme Greed sees the smallest ($3,112). Risk appetite decreases as confidence increases.
-
-4. **Directional Bias Varies by Sentiment** — Extreme Fear shows the strongest long bias (51.81%), while Extreme Greed shows short bias (46.29%). Traders show contrarian behavior.
-
-5. **Top Traders Outperform Consistently** — Top 20 traders generated $10.2M PnL with 42.81% win rate vs. bottom 20 traders' $1.1M and 36.73%. This 9.5x performance gap shows skill matters.
-
-6. **Position Size is the Key Profitability Driver** — Large position traders earn ~21x more ($93.12 vs $4.38 per trade) despite similar win rates. Size management is critical for absolute returns.
-
-7. **Trade Direction Dominates Profitability Prediction** — The Random Forest model shows trade direction (70.78% importance) is by far the most predictive feature. Getting direction right matters more than sentiment timing.
-
----
-
-## 💡 Strategy Recommendations
-
-### Strategy 1: Trend-Following During Extreme Greed
-Trade trend-following strategies during Extreme Greed periods (46.49% win rate). Use larger positions to capture peak market momentum when confidence is highest.
-
-### Strategy 2: Volatility Trading During Fear
-Execute mean-reversion and volatility strategies during Fear conditions. High trading volume ($483.3M) and activity create opportunities, but apply stricter risk management as fear periods show lower win rates (42.08%).
-
-### Strategy 3: Position Sizing Based on Sentiment
-Scale position size inversely with greed sentiment. Increase size during fear/extreme fear, decrease during greed/extreme greed. This matches successful trader behavior observed in the data.
-
-### Strategy 4: Directional Accuracy Focus
-Prioritize directional accuracy over sentiment timing. Since direction has 70.78% predictive importance, a 55% directional win rate will outperform most sentiment-based strategies.
-
-### Strategy 5: Emulate Top Trader Behavior
-Top traders maintain 42.81% win rates across all sentiments. Focus on consistent, disciplined execution rather than sentiment-dependent tactics. Emotional markets favor prepared traders.
-
----
-
-## Technologies Used
-
-- Python 3.11
-- Pandas (data manipulation)
-- NumPy (numerical computing)
-- Matplotlib (visualization)
-- Seaborn (styled plots)
-- Scikit-Learn (Random Forest modeling)
-- Streamlit (interactive dashboard)
-- Jupyter Notebook (exploratory analysis)
-
----
-
-## 📊 Dashboard Features
-
-The interactive Streamlit dashboard includes:
-
-- **Sentiment Filter** — Select one or multiple sentiment classifications to analyze
-- **Date Range Picker** — Filter trades by custom date range
-- **Direction Filter** — Analyze Long, Short, or all trades
-- **KPI Metrics** — 6 key cards: Total Trades, Total PnL, Win Rate %, Unique Traders, Avg Trade Size, Avg PnL/Trade
-- **Sentiment Summary Table** — Aggregated metrics by classification
-- **4-Chart Grid** — Avg PnL by sentiment, Win Rate by sentiment, Trade Count, Position Size distribution
-- **Trade Direction Analysis** — Stacked bar chart showing Long vs Short mix by sentiment
-- **Top vs Bottom Traders** — Performance comparison of top 10 and bottom 10 traders
-- **Raw Data Explorer** — Browse filtered trade-level details (first 200 rows)
-
----
-
-## 📈 Output Files & Reports
-
-All analysis results are saved in the `reports/` folder:
-
-- **`sentiment_analysis_summary.csv`** — Performance metrics by sentiment classification
-- **`trader_segmentation.csv`** — Large vs small trader performance comparison
-- **`top_vs_bottom_traders.csv`** — Top 20 vs bottom 20 trader profitability
-- **`model_feature_importance.csv`** — Feature importance scores from Random Forest model
-- **`analysis_report.html`** — Professional HTML report with tables, findings, and recommendations (open in browser)
-
----
-
-## Repository Structure
-
-```text
+``` text
 prime-Trade-analysis/
-├── .venv/
-├── dashboard.py
+│
 ├── data/
 │   ├── fear_greed_index.csv
 │   └── historical_data.csv
+│
 ├── notebook/
 │   └── 1.ipynb
+│
 ├── reports/
+│
+├── dashboard.py
 ├── requirements.txt
 └── README.md
 ```
 
----
+------------------------------------------------------------------------
 
-## How to Run
+# ⚡ Quick Start
 
-### Install Dependencies
+## Clone Repository
 
-```powershell
-python -m pip install -r requirements.txt
+``` bash
+git clone https://github.com/yourusername/prime-Trade-analysis.git
+cd prime-Trade-analysis
 ```
 
-### Run the Streamlit Dashboard
+## Install
 
-```powershell
+``` bash
+pip install -r requirements.txt
+```
+
+## Launch Dashboard
+
+``` bash
 streamlit run dashboard.py
 ```
 
-### Launch the Notebook
+Open:
 
-```powershell
-jupyter notebook
+    http://localhost:8501
+
+------------------------------------------------------------------------
+
+# 📄 Generated Reports
+
+-   sentiment_analysis_summary.csv
+-   trader_segmentation.csv
+-   top_vs_bottom_traders.csv
+-   model_feature_importance.csv
+-   analysis_report.html
+
+------------------------------------------------------------------------
+
+# 🔮 Future Improvements
+
+-   Time-series forecasting
+-   XGBoost & LightGBM comparison
+-   Live crypto API integration
+-   Docker deployment
+-   Cloud hosting
+-   LLM-powered trading insights
+
+------------------------------------------------------------------------
+
+# 🤝 Contributing
+
+Contributions are welcome.
+
+1.  Fork
+2.  Create feature branch
+3.  Commit
+4.  Push
+5.  Open Pull Request
+
+------------------------------------------------------------------------
+
+# 📜 License
+
+MIT License.
+
+------------------------------------------------------------------------
+
+# 👨‍💻 Author
+
+## Bhagy Tholiya
+
+Computer Science Student • Data Science & Machine Learning Enthusiast
+
+GitHub: https://github.com/bhagy-patel1
+
+------------------------------------------------------------------------
+
+```{=html}
+<p align="center">
 ```
+### ⭐ If you found this project useful, consider giving it a star!
 
-Then open `notebook/1.ipynb`.
+Made with ❤️ by **Bhagy Tholiya**
 
----
-
-## 🔄 Git & Version Control
-
-### Initialize Git Repository
-
-```powershell
-cd d:\prime-Trade-analysis
-
-# Initialize git
-git init
-
-# Configure user
-git config user.name "Your Name"
-git config user.email "your.email@example.com"
-
-# Add all files
-git add .
-
-# Initial commit
-git commit -m "Initial commit: Project structure and dependencies"
+```{=html}
+</p>
 ```
-
-### Phase-Wise Commits
-
-Follow this commit strategy to track project development stages:
-
-#### **Phase 1: Infrastructure Setup** ✅
-```powershell
-git add requirements.txt .venv/
-git commit -m "Phase 1: Setup Python environment with 45 packages (Streamlit, Pandas, NumPy, etc.)"
-```
-
-#### **Phase 2: Data Pipeline & Path Resolution** ✅
-```powershell
-git add data/ dashboard.py
-git commit -m "Phase 2: Fix file paths with pathlib, load and merge fear_greed_index.csv + historical_data.csv"
-```
-
-#### **Phase 3: Dashboard Development** ✅
-```powershell
-git add dashboard.py
-git commit -m "Phase 3: Build interactive dashboard with filters, 6 KPI metrics, charts, and trader analysis"
-```
-
-#### **Phase 4: Documentation** ✅
-```powershell
-git add README.md
-git commit -m "Phase 4: Add comprehensive project documentation with setup guide and analysis descriptions"
-```
-
-#### **Phase 5: Report Generation** ✅
-```powershell
-git add reports/
-git commit -m "Phase 5: Generate analysis reports - CSV summaries (sentiment, traders, features) + HTML report"
-```
-
-#### **Phase 6: Final Enhancements** ✅
-```powershell
-git add README.md
-git commit -m "Phase 6: Final touches - update README, add git workflow, troubleshooting guide"
-```
-
-### View Commit History
-
-```powershell
-# View all commits
-git log --oneline
-
-# View detailed commits with authors
-git log --oneline --decorate
-
-# View last 10 commits
-git log --oneline -n 10
-
-# View changes in specific commit
-git show <commit-hash>
-```
-
-### Create Release Tag
-
-```powershell
-# Tag current version
-git tag -a v1.0 -m "Release v1.0: Trader Performance vs Market Sentiment Analysis Dashboard"
-
-# View all tags
-git tag -l
-
-# Push tags to remote
-git push origin --tags
-```
-
-### .gitignore Setup
-
-Create `.gitignore` in project root:
-
-```powershell
-# Create .gitignore file
-$content = @"
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-*.egg-info/
-dist/
-build/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Streamlit
-.streamlit/
-*.streamlit.run
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Temp & Cache
-*.tmp
-.cache/
-*.log
-"@
-
-$content | Out-File -Encoding UTF8 .gitignore
-git add .gitignore
-git commit -m "Add .gitignore file"
-```
-
-### Push to GitHub/GitLab
-
-```powershell
-# Create repository on GitHub first, then:
-
-# Add remote
-git remote add origin https://github.com/yourusername/prime-Trade-analysis.git
-
-# Verify remote added
-git remote -v
-
-# Push main branch
-git branch -M main
-git push -u origin main
-
-# Push all commits and tags
-git push origin main --tags
-```
-
-### Useful Git Commands
-
-```powershell
-# Check status
-git status
-
-# View branch information
-git branch -a
-
-# Create new branch for feature
-git checkout -b feature/new-feature
-
-# Switch between branches
-git checkout main
-
-# Merge branch to main
-git merge feature/new-feature
-
-# Delete branch after merge
-git branch -d feature/new-feature
-
-# Amend last commit
-git commit --amend -m "Updated message"
-
-# View diff between commits
-git diff <commit1> <commit2>
-```
-
----
-
-## Author
-
-**Bhagy Tholiya**
-
-Data Science / Analytics Intern Assignment – Primetrade.ai
